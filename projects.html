@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects &amp; Builds — Henri Withöft</title>
+    <title>Projects — Henri Withöft</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,116 +52,117 @@
 
     <div id="navbar"></div>
 
-    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 flex-grow space-y-16 w-full">
+    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 flex-grow space-y-12 w-full">
 
         <!-- Header -->
         <section class="space-y-4">
             <span class="text-xs font-mono text-signalOrange uppercase tracking-wider block">
-                02 // ENGINEERING &amp; RESEARCH LOG
+                02 // ARCHIVE &amp; BUILDS
             </span>
             <h1 class="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-white">
-                <span class="lang-en">Selected Projects &amp; Technical Builds</span>
-                <span class="lang-de">Ausgewählte Projekte &amp; Entwicklungen</span>
+                <span class="lang-en">Projects</span>
+                <span class="lang-de">Projekte</span>
             </h1>
             <p class="text-base text-textMuted max-w-2xl leading-relaxed">
-                <span class="lang-en">Hands-on hardware prototypes, CAD/3D-printed assemblies, orbital mission modeling, software tools, and archival research.</span>
-                <span class="lang-de">Praktische Hardware-Prototypen, CAD- und 3D-Druck-Baugruppen, Raumfahrt-Modellierung, Software-Tools und Quellenforschung.</span>
+                <span class="lang-en">Grouped into hands-on technical builds and non-hardware research work.</span>
+                <span class="lang-de">Unterteilt in technische Eigenentwicklungen und weitere Forschungsarbeiten.</span>
             </p>
         </section>
 
-        <!-- Projects Grid -->
-        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Two Main Cards: Tech Builds & Other Stuff -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
 
-            <!-- Project 1: Split-Flap & Electromechanical Hardware -->
-            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
-                        <span class="text-signalOrange">PROJ-01 // MECHATRONICS</span>
-                        <span>ITERATIVE BUILD</span>
-                    </div>
-                    <h2 class="text-xl font-semibold text-white">
-                        <span class="lang-en">Split-Flap Display &amp; Actuated Mechanisms</span>
-                        <span class="lang-de">Fallblattanzeige &amp; Aktuatorik</span>
+            <!-- MAIN CARD 1: Tech Builds -->
+            <div class="rounded-md bg-cardBg border border-borderSubtle p-6 sm:p-7 space-y-6">
+                <div class="border-b border-borderSubtle pb-4 space-y-1">
+                    <span class="text-[11px] font-mono text-signalOrange uppercase block">
+                        <span class="lang-en">CATEGORY 01 // ENGINEERING</span>
+                        <span class="lang-de">BEREICH 01 // TECHNIK</span>
+                    </span>
+                    <h2 class="text-2xl font-semibold text-white">
+                        <span class="lang-en">Tech Builds</span>
+                        <span class="lang-de">Tech Builds</span>
                     </h2>
-                    <p class="text-sm text-textMuted leading-relaxed">
-                        <span class="lang-en">Modular mechanical flap units designed in Fusion 360 and 3D printed in PLA/PETG, driven by ESP32 microcontrollers, stepper motors, and Hall-effect home indexing after testing torque limits empirically.</span>
-                        <span class="lang-de">Modulare mechanische Fallblatt-Einheiten, konstruiert in Fusion 360 und in PLA/PETG gedruckt, angesteuert über ESP32, Schrittmotoren und Hall-Sensoren nach empirischer Drehmomentprüfung.</span>
-                    </p>
                 </div>
-                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">ESP32</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">STEPPER &amp; HALL</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">FUSION 360 / 3D PRINT</span>
-                </div>
-            </article>
 
-            <!-- Project 2: Space Mission Design -->
-            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
-                        <span class="text-signalOrange">PROJ-02 // AEROSPACE</span>
-                        <span>MISSION ANALYSIS</span>
+                <div class="space-y-5 divide-y divide-borderSubtle">
+                    <!-- Robotic Arm -->
+                    <div class="pt-1 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                            <span class="text-signalOrange">ROBOTICS</span>
+                            <span>ACTUATION &amp; KINEMATICS</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-white">
+                            <span class="lang-en">Robotic Arm</span>
+                            <span class="lang-de">Roboterarm</span>
+                        </h3>
+                        <p class="text-sm text-textMuted leading-relaxed">
+                            <span class="lang-en">Articulated mechanical arm prototype focused on joint actuation, structural linkage design, and controlled motion.</span>
+                            <span class="lang-de">Gelenkiger Roboterarm-Prototyp mit Fokus auf Aktorik, Gelenkmechanik und präziser Bewegungssteuerung.</span>
+                        </p>
                     </div>
-                    <h2 class="text-xl font-semibold text-white">
-                        <span class="lang-en">Orbital Mechanics &amp; Mission Architecture</span>
-                        <span class="lang-de">Orbitalmechanik &amp; Missionsarchitektur</span>
+
+                    <!-- Split-Flap Display with AI Integration -->
+                    <div class="pt-5 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                            <span class="text-signalOrange">MECHATRONICS + AI</span>
+                            <span>ESP32 // STEPPERS // HALL</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-white">
+                            <span class="lang-en">Split-Flap Display with AI Integration</span>
+                            <span class="lang-de">Fallblattanzeige mit AI-Integration</span>
+                        </h3>
+                        <p class="text-sm text-textMuted leading-relaxed">
+                            <span class="lang-en">3D-printed flap modules driven by stepper motors, Hall-effect indexing, and microcontroller control, paired with AI-powered content and message generation.</span>
+                            <span class="lang-de">3D-gedruckte Fallblattmodule mit Schrittmotoren, Hall-Sensor-Referenzierung und Mikrocontroller-Steuerung—ergänzt um AI-gestützte Inhalts- und Textsteuerung.</span>
+                        </p>
+                    </div>
+
+                    <!-- Web Stuff -->
+                    <div class="pt-5 space-y-1.5">
+                        <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                            <span class="text-signalOrange">WEB &amp; SOFTWARE</span>
+                            <span>REACT // JS // TOOLS</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-white">
+                            <span class="lang-en">Web Applications &amp; Interactive Tools</span>
+                            <span class="lang-de">Web-Anwendungen &amp; Interaktive Tools</span>
+                        </h3>
+                        <p class="text-sm text-textMuted leading-relaxed">
+                            <span class="lang-en">Interactive web tools including project planners, habit trackers, and 3D spatial layout apps built and deployed on modern web stacks.</span>
+                            <span class="lang-de">Interaktive Web-Werkzeuge wie Projektplaner, Habit-Tracker und 3D-Raumplaner mit modernen Web-Technologien.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN CARD 2: Other Stuff -->
+            <div class="rounded-md bg-cardBg border border-borderSubtle p-6 sm:p-7 space-y-6">
+                <div class="border-b border-borderSubtle pb-4 space-y-1">
+                    <span class="text-[11px] font-mono text-signalOrange uppercase block">
+                        <span class="lang-en">CATEGORY 02 // RESEARCH &amp; WRITING</span>
+                        <span class="lang-de">BEREICH 02 // FORSCHUNG &amp; TEXT</span>
+                    </span>
+                    <h2 class="text-2xl font-semibold text-white">
+                        <span class="lang-en">Other Stuff</span>
+                        <span class="lang-de">Other Stuff</span>
                     </h2>
-                    <p class="text-sm text-textMuted leading-relaxed">
-                        <span class="lang-en">End-to-end mission design exercises covering orbit selection, propellant and delta-v budgets, power/thermal trade-offs, and attitude control concepts.</span>
-                        <span class="lang-de">Missionsauslegung von Orbitwahl über Treibstoff- und Delta-v-Budgets sowie Energie-/Thermik-Abwägungen bis hin zur Lageregelung.</span>
-                    </p>
                 </div>
-                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">ORBITAL DYNAMICS</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">SYSTEMS ENGINEERING</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">DELTA-V</span>
-                </div>
-            </article>
 
-            <!-- Project 3: Software & Interactive Web Tools -->
-            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
-                        <span class="text-signalOrange">PROJ-03 // SOFTWARE</span>
-                        <span>WEB &amp; ALGORITHMS</span>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                        <span class="text-signalOrange">HISTORICAL RESEARCH</span>
+                        <span>ISBN 978-3-910246-43-0</span>
                     </div>
-                    <h2 class="text-xl font-semibold text-white">
-                        <span class="lang-en">Interactive Web Planners &amp; 3D Spatial Tools</span>
-                        <span class="lang-de">Interaktive Planer &amp; 3D-Raumwerkzeuge</span>
-                    </h2>
-                    <p class="text-sm text-textMuted leading-relaxed">
-                        <span class="lang-en">Browser-based project planners, habit trackers, spatial 3D layout tools, and algorithmic problem-solving built with modern JavaScript, React, and C/Python fundamentals.</span>
-                        <span class="lang-de">Browserbasierte Projektplaner, Habit-Tracker, räumliche 3D-Werkzeuge sowie algorithmische Lösungen auf Basis von JavaScript, React und C/Python.</span>
-                    </p>
-                </div>
-                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">JAVASCRIPT / REACT</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">C &amp; PYTHON</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">GIT / VERCEL</span>
-                </div>
-            </article>
-
-            <!-- Project 4: Historical Monograph & Archival Research -->
-            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
-                        <span class="text-signalOrange">PROJ-04 // HISTORICAL RESEARCH</span>
-                        <span>PUBLISHED BOOK</span>
-                    </div>
-                    <h2 class="text-xl font-semibold text-white">
+                    <h3 class="text-lg font-semibold text-white">
                         Die Unglaubliche Geschichte von Rosa Willinger
-                    </h2>
+                    </h3>
                     <p class="text-sm text-textMuted leading-relaxed">
-                        <span class="lang-en">Co-authored historical biography published with Edition Virgines (ISBN 978-3-910246-43-0), synthesizing archival documents and historical context with rigorous source verification.</span>
-                        <span class="lang-de">Mitverfasste historische Biografie bei Edition Virgines (ISBN 978-3-910246-43-0) auf Basis von Archivquellen und präziser historischer Einordnung.</span>
+                        <span class="lang-en">Co-authored historical monograph published with Edition Virgines, grounded in archival records and primary-source analysis in Rhineland history.</span>
+                        <span class="lang-de">Mitverfasstes historisches Buch bei Edition Virgines auf Basis von Archivquellen und quellenkritischer Arbeit zur rheinischen Geschichte.</span>
                     </p>
                 </div>
-                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">PRIMARY SOURCES</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">MONOGRAPH</span>
-                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">RHINELAND HISTORY</span>
-                </div>
-            </article>
+            </div>
 
         </section>
 
