@@ -4,101 +4,118 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact — Henri Withöft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
         html.lang-en-active .lang-de { display: none !important; }
         html.lang-de-active .lang-en { display: none !important; }
+        body {
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
     </style>
+
     <script src="components.js" defer></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+
     <script>
         tailwind.config = {
             theme: {
                 extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
                     colors: {
-                        darkBg: '#090a0f',
-                        cardBg: '#11131a',
-                        borderSubtle: '#1e2230',
-                        accentBlue: '#3b82f6',
-                        accentPurple: '#8b5cf6',
+                        darkBg: '#0B0C0E',
+                        cardBg: '#121418',
+                        surfaceHover: '#171A20',
+                        borderSubtle: '#23262F',
+                        borderStrong: '#383D4B',
+                        signalOrange: '#E04F33',
+                        signalHover: '#C84127',
+                        textMuted: '#8B92A0',
                     }
                 }
             }
         }
     </script>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%228%22 fill=%22%230B0C0E%22 stroke=%22%2323262F%22 stroke-width=%222%22/><rect x=%228%22 y=%228%22 width=%226%22 height=%226%22 fill=%22%23E04F33%22/><text x=%2232%22 y=%2241%22 font-family=%22monospace%22 font-weight=%22bold%22 font-size=%2222%22 fill=%22%23F4F5F7%22 text-anchor=%22middle%22>HW</text></svg>">
 </head>
-<body class="bg-darkBg text-slate-100 font-sans antialiased selection:bg-accentBlue selection:text-white min-h-screen flex flex-col justify-between">
+<body class="bg-darkBg text-[#F4F5F7] font-sans antialiased selection:bg-signalOrange selection:text-white min-h-screen flex flex-col justify-between">
 
     <div id="navbar"></div>
 
-    <main class="max-w-4xl mx-auto px-6 py-16 flex-grow space-y-8">
-        <div class="space-y-4 mb-8">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-xs font-mono">
-                <i class="fas fa-paper-plane"></i> /contact
-            </div>
-            <h1 class="text-3xl font-bold tracking-tight text-white">
-                <span class="lang-en">Get in Touch & Credentials</span>
-                <span class="lang-de">Kontakt & Unterlagen</span>
+    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 flex-grow space-y-12 w-full">
+
+        <!-- Header -->
+        <section class="space-y-4">
+            <span class="text-xs font-mono text-signalOrange uppercase tracking-wider block">
+                04 // DIRECT CHANNELS
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-white">
+                <span class="lang-en">Get in Touch</span>
+                <span class="lang-de">Kontakt</span>
             </h1>
-            <p class="text-slate-400 text-sm max-w-xl">
-                <span class="lang-en">Direct contacts and academic CV download for admissions or inquiries.</span>
-                <span class="lang-de">Direkte Kontaktdaten und akademischer Lebenslauf zum Download.</span>
+            <p class="text-base text-textMuted max-w-2xl leading-relaxed">
+                <span class="lang-en">For academic inquiries, STEM programs, engineering collaborations, or historical research correspondence in English or German.</span>
+                <span class="lang-de">Für akademische Anfragen, MINT-Programme, technische Kooperationen oder Rückfragen zur Geschichtsforschung auf Deutsch oder Englisch.</span>
             </p>
-        </div>
+        </section>
 
-        <div class="grid gap-6 sm:grid-cols-2 max-w-2xl">
-            <!-- Email & Socials -->
-            <div class="p-8 rounded-2xl bg-cardBg border border-borderSubtle space-y-6 shadow-xl flex flex-col justify-between">
-                <div class="space-y-4">
-                    <div class="flex items-center gap-4 text-slate-300">
-                        <div class="w-12 h-12 rounded-xl bg-darkBg border border-borderSubtle flex items-center justify-center text-accentBlue text-lg">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <p class="text-xs text-slate-400 font-medium tracking-wider uppercase">
-                                <span class="lang-en">Direct Email</span>
-                                <span class="lang-de">E-Mail Adresse</span>
-                            </p>
-                            <a href="mailto:Henri.withoeft@gmail.com" class="text-sm font-semibold text-white hover:text-accentBlue transition-colors break-all">
-                                Henri.withoeft@gmail.com
-                            </a>
-                        </div>
-                    </div>
-                </div>
+        <!-- Contact Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
 
-                <div class="pt-6 border-t border-borderSubtle flex items-center justify-between text-sm text-slate-400">
-                    <a href="https://www.linkedin.com/in/henri-with%C3%B6ft-70763440b/" target="_blank" class="hover:text-accentBlue transition-colors flex items-center gap-2">
-                        <i class="fab fa-linkedin text-base text-accentBlue"></i> LinkedIn
-                    </a>
-                    <a href="https://github.com/henri20HUB" target="_blank" class="hover:text-white transition-colors flex items-center gap-2">
-                        <i class="fab fa-github text-base"></i> GitHub
-                    </a>
+            <!-- GitHub -->
+            <a href="https://github.com/henri20HUB" target="_blank" rel="noopener noreferrer" class="rounded-md bg-cardBg border border-borderSubtle hover:border-signalOrange p-6 transition-colors space-y-2 group">
+                <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                    <span>CODE &amp; REPOSITORIES</span>
+                    <span class="text-signalOrange group-hover:translate-x-0.5 transition-transform">&rarr;</span>
                 </div>
+                <h2 class="text-lg font-semibold text-white">GitHub (@henri20HUB)</h2>
+                <p class="text-xs text-textMuted">
+                    <span class="lang-en">Software projects, web tools, and build repositories.</span>
+                    <span class="lang-de">Softwareprojekte, Web-Werkzeuge und Code-Repositories.</span>
+                </p>
+            </a>
+
+            <!-- CV Download -->
+            <a href="assets/Henri_Withoft_CV.pdf" download target="_blank" class="rounded-md bg-cardBg border border-borderSubtle hover:border-signalOrange p-6 transition-colors space-y-2 group">
+                <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                    <span>DOCUMENTATION</span>
+                    <span class="text-signalOrange">&darr;</span>
+                </div>
+                <h2 class="text-lg font-semibold text-white">
+                    <span class="lang-en">Curriculum Vitae (PDF)</span>
+                    <span class="lang-de">Lebenslauf (PDF)</span>
+                </h2>
+                <p class="text-xs text-textMuted">
+                    <span class="lang-en">Academic record, coursework, and publication details.</span>
+                    <span class="lang-de">Schulischer Werdegang, Kurse und Publikationsdaten.</span>
+                </p>
+            </a>
+
+            <!-- Location -->
+            <div class="rounded-md bg-cardBg border border-borderSubtle p-6 space-y-2">
+                <div class="flex items-center justify-between text-xs font-mono text-textMuted">
+                    <span>LOCATION</span>
+                    <span class="text-signalOrange">CET / CEST</span>
+                </div>
+                <h2 class="text-lg font-semibold text-white">Düsseldorf, Germany</h2>
+                <p class="text-xs text-textMuted">
+                    <span class="lang-en">Fluent in German &amp; English; basic French.</span>
+                    <span class="lang-de">Fließend Deutsch &amp; Englisch; Grundkenntnisse Französisch.</span>
+                </p>
             </div>
 
-            <!-- Download CV Card -->
-            <div class="p-8 rounded-2xl bg-cardBg border border-borderSubtle space-y-6 shadow-xl flex flex-col justify-between">
-                <div class="space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-accentBlue/10 border border-accentBlue/20 flex items-center justify-center text-accentBlue text-lg">
-                        <i class="fas fa-file-pdf"></i>
-                    </div>
-                    <h2 class="text-lg font-semibold text-white">
-                        <span class="lang-en">Academic CV</span>
-                        <span class="lang-de">Akademischer Lebenslauf</span>
-                    </h2>
-                    <p class="text-xs text-slate-400 leading-relaxed">
-                        <span class="lang-en">Formal 1-page overview of educational history, certifications, published research, and technical background.</span>
-                        <span class="lang-de">1-seitige Übersicht zu Bildungsweg, Zertifikaten, Publikationen und technischem Hintergrund.</span>
-                    </p>
-                </div>
+        </section>
 
-                <a href="assets/Henri_Withoft_CV.pdf" download target="_blank" class="w-full py-3 px-4 rounded-xl bg-accentBlue hover:bg-blue-600 text-white text-xs font-semibold tracking-wide flex items-center justify-center gap-2 transition-all shadow-lg shadow-accentBlue/20">
-                    <i class="fas fa-download"></i> 
-                    <span class="lang-en">Download PDF CV</span>
-                    <span class="lang-de">Lebenslauf als PDF herunterladen</span>
-                </a>
-            </div>
-        </div>
     </main>
 
     <div id="footer"></div>

@@ -3,325 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects — Henri Withöft</title>
+    <title>Projects &amp; Builds — Henri Withöft</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
     <style>
         html.lang-en-active .lang-de { display: none !important; }
         html.lang-de-active .lang-en { display: none !important; }
+        body {
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
     </style>
+
     <script src="components.js" defer></script>
     <script defer src="/_vercel/insights/script.js"></script>
+
     <script>
         tailwind.config = {
             theme: {
                 extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
                     colors: {
-                        darkBg: '#090a0f',
-                        cardBg: '#11131a',
-                        borderSubtle: '#1e2230',
-                        accentBlue: '#3b82f6',
-                        accentPurple: '#8b5cf6',
+                        darkBg: '#0B0C0E',
+                        cardBg: '#121418',
+                        surfaceHover: '#171A20',
+                        borderSubtle: '#23262F',
+                        borderStrong: '#383D4B',
+                        signalOrange: '#E04F33',
+                        signalHover: '#C84127',
+                        textMuted: '#8B92A0',
                     }
                 }
             }
         }
     </script>
-    <meta property="og:title" content="Projects — Henri Withöft" />
-    <meta property="og:description" content="Technical builds, web infrastructures, and academic certifications." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%228%22 fill=%22%230B0C0E%22 stroke=%22%2323262F%22 stroke-width=%222%22/><rect x=%228%22 y=%228%22 width=%226%22 height=%226%22 fill=%22%23E04F33%22/><text x=%2232%22 y=%2241%22 font-family=%22monospace%22 font-weight=%22bold%22 font-size=%2222%22 fill=%22%23F4F5F7%22 text-anchor=%22middle%22>HW</text></svg>">
 </head>
-<body class="bg-darkBg text-slate-100 font-sans antialiased selection:bg-accentBlue selection:text-white min-h-screen flex flex-col justify-between">
+<body class="bg-darkBg text-[#F4F5F7] font-sans antialiased selection:bg-signalOrange selection:text-white min-h-screen flex flex-col justify-between">
 
     <div id="navbar"></div>
 
-    <main class="max-w-4xl mx-auto px-6 py-16 flex-grow space-y-16">
+    <main class="max-w-5xl mx-auto px-6 py-12 sm:py-16 flex-grow space-y-16 w-full">
 
-        <!-- SECTION 1: Technical Builds -->
-        <div class="space-y-6">
-            <div class="space-y-2">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-xs font-mono">
-                    <i class="fas fa-terminal"></i> /technical-builds
-                </div>
-                <h1 class="text-3xl font-bold tracking-tight text-white">
-                    <span class="lang-en">Technical Builds & Engineering</span>
-                    <span class="lang-de">Technische Entwicklungen & Ingenieurwesen</span>
-                </h1>
-            </div>
+        <!-- Header -->
+        <section class="space-y-4">
+            <span class="text-xs font-mono text-signalOrange uppercase tracking-wider block">
+                02 // ENGINEERING &amp; RESEARCH LOG
+            </span>
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-[-0.03em] text-white">
+                <span class="lang-en">Selected Projects &amp; Technical Builds</span>
+                <span class="lang-de">Ausgewählte Projekte &amp; Entwicklungen</span>
+            </h1>
+            <p class="text-base text-textMuted max-w-2xl leading-relaxed">
+                <span class="lang-en">Hands-on hardware prototypes, CAD/3D-printed assemblies, orbital mission modeling, software tools, and archival research.</span>
+                <span class="lang-de">Praktische Hardware-Prototypen, CAD- und 3D-Druck-Baugruppen, Raumfahrt-Modellierung, Software-Tools und Quellenforschung.</span>
+            </p>
+        </section>
 
-            <!-- Engineering & Hardware Stack Box -->
-            <div class="p-4 rounded-xl bg-cardBg/60 border border-borderSubtle space-y-2">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-2">
-                        <i class="fas fa-microchip text-accentBlue"></i>
-                        <span class="lang-en">Engineering & Hardware Stack</span>
-                        <span class="lang-de">Ingenieur- & Hardware-Stack</span>
-                    </span>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs font-mono">
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fab fa-raspberry-pi text-red-400 mr-1.5"></i>Raspberry Pi</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-microchip text-teal-400 mr-1.5"></i>Arduino PWM</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fab fa-git-alt text-orange-400 mr-1.5"></i>Git</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-cloud text-accentBlue mr-1.5"></i>Vercel CI/CD</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fab fa-html5 text-orange-500 mr-1.5"></i>HTML5 / Tailwind</span>
-                </div>
-            </div>
+        <!-- Projects Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-            <div class="grid gap-6 sm:grid-cols-2">
-                <!-- Robotic Arm -->
-                <div class="p-6 rounded-2xl bg-cardBg border border-borderSubtle flex flex-col justify-between space-y-4 hover:border-accentBlue/50 transition-all">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <h2 class="font-semibold text-white text-base">
-                                <span class="lang-en">Robotic Arm Project</span>
-                                <span class="lang-de">Roboterarm-Projekt</span>
-                            </h2>
-                            <span class="text-xs font-mono text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">
-                                <span class="lang-en">In Progress</span>
-                                <span class="lang-de">In Bearbeitung</span>
-                            </span>
-                        </div>
-                        <p class="text-sm text-slate-400 leading-relaxed">
-                            <span class="lang-en">Developing a multi-axis robotic arm utilizing a Raspberry Pi microcomputer and Arduino microcontrollers for precise motor control and sensor feedback.</span>
-                            <span class="lang-de">Entwicklung eines mehrachsigen Roboterarms mit Raspberry Pi und Arduino-Mikrocontrollern zur präzisen Motorsteuerung und Sensorrückmeldung.</span>
-                        </p>
+            <!-- Project 1: Split-Flap & Electromechanical Hardware -->
+            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
+                        <span class="text-signalOrange">PROJ-01 // MECHATRONICS</span>
+                        <span>ITERATIVE BUILD</span>
                     </div>
-                    <div class="pt-3 border-t border-borderSubtle/60 flex items-center justify-between text-xs">
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300 text-xs font-mono"><i class="fab fa-raspberry-pi text-red-400 mr-1"></i>Raspberry Pi</span>
-                            <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300 text-xs font-mono"><i class="fas fa-microchip text-accentBlue mr-1"></i>Arduino</span>
-                        </div>
-                        <a href="https://github.com/henri20HUB" target="_blank" class="text-accentBlue hover:text-blue-400 transition-colors inline-flex items-center gap-1 font-medium">
-                            GitHub <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Portfolio Infrastructure -->
-                <div class="p-6 rounded-2xl bg-cardBg border border-borderSubtle flex flex-col justify-between space-y-4 hover:border-accentBlue/50 transition-all">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <h2 class="font-semibold text-white text-base">
-                                <span class="lang-en">Portfolio Infrastructure</span>
-                                <span class="lang-de">Portfolio-Infrastruktur</span>
-                            </h2>
-                            <div class="w-8 h-8 rounded-lg bg-accentBlue/10 border border-accentBlue/20 flex items-center justify-center text-accentBlue">
-                                <i class="fas fa-code-branch text-xs"></i>
-                            </div>
-                        </div>
-                        <p class="text-sm text-slate-400 leading-relaxed">
-                            <span class="lang-en">Custom multi-page portfolio built with HTML and Tailwind CSS, integrated with Git version control and Vercel edge deployment.</span>
-                            <span class="lang-de">Mehrseitiges Portfolio entwickelt mit HTML und Tailwind CSS, angebunden an Git-Versionskontrolle und Vercel Deployment.</span>
-                        </p>
-                    </div>
-                    <div class="pt-3 border-t border-borderSubtle/60 flex items-center justify-between text-xs">
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300 text-xs font-mono"><i class="fab fa-git-alt text-red-400 mr-1"></i>Git</span>
-                            <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300 text-xs font-mono"><i class="fas fa-cloud text-accentBlue mr-1"></i>Vercel</span>
-                        </div>
-                        <a href="https://github.com/henri20HUB" target="_blank" class="text-accentBlue hover:text-blue-400 transition-colors inline-flex items-center gap-1 font-medium">
-                            <span class="lang-en">Repository</span>
-                            <span class="lang-de">Repository</span>
-                            <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- GitHub Infrastructures Overview -->
-            <div class="p-6 rounded-2xl bg-cardBg border border-borderSubtle space-y-4">
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                    <div class="space-y-1">
-                        <h3 class="font-semibold text-white text-base flex items-center gap-2">
-                            <i class="fab fa-github text-slate-200"></i> 
-                            <span class="lang-en">GitHub Web Infrastructures & Repositories</span>
-                            <span class="lang-de">GitHub Web-Infrastrukturen & Repositories</span>
-                        </h3>
-                        <p class="text-xs text-slate-400">
-                            <span class="lang-en">Overview of multiple static sites and web deployments built for different use cases.</span>
-                            <span class="lang-de">Übersicht mehrerer Web-Projekte und Deployments für verschiedene Verwendungszwecke.</span>
-                        </p>
-                    </div>
-                    <a href="https://github.com/henri20HUB?tab=repositories" target="_blank" class="px-4 py-2 rounded-xl bg-accentBlue/10 hover:bg-accentBlue/20 border border-accentBlue/30 text-accentBlue text-xs font-semibold tracking-wide transition-all inline-flex items-center gap-2">
-                        <span class="lang-en">View All Repositories</span>
-                        <span class="lang-de">Alle Repositories anzeigen</span>
-                        <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- SECTION 2: Courses & Certifications -->
-        <div class="space-y-6 pt-8 border-t border-borderSubtle">
-            <div class="space-y-2">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-accentPurple/10 border border-accentPurple/20 text-accentPurple text-xs font-mono">
-                    <i class="fas fa-laptop-code"></i> /courses-and-certifications
-                </div>
-                <h2 class="text-2xl font-bold tracking-tight text-white">
-                    <span class="lang-en">Courses & Certifications</span>
-                    <span class="lang-de">Kurse & Zertifikate</span>
-                </h2>
-            </div>
-
-            <!-- Academic CS & Space Systems Stack Box -->
-            <div class="p-4 rounded-xl bg-cardBg/60 border border-borderSubtle space-y-2">
-                <div class="flex items-center justify-between">
-                    <span class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-2">
-                        <i class="fas fa-graduation-cap text-accentPurple"></i>
-                        <span class="lang-en">CS & Space Systems Concepts</span>
-                        <span class="lang-de">Informatik- & Raumfahrtsysteme-Konzepte</span>
-                    </span>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs font-mono">
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-code text-accentBlue mr-1.5"></i>C & Algorithms</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fab fa-python text-amber-400 mr-1.5"></i>Python</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-database text-teal-400 mr-1.5"></i>SQL & Data Structures</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-globe text-accentPurple mr-1.5"></i>Orbital Mechanics</span>
-                    <span class="px-2.5 py-1 rounded-md bg-darkBg border border-borderSubtle text-slate-300"><i class="fas fa-space-shuttle text-red-400 mr-1.5"></i>Spacecraft Subsystems</span>
-                </div>
-            </div>
-
-            <div class="grid gap-6 sm:grid-cols-2">
-                <!-- CS50x -->
-                <div class="p-6 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 flex flex-col justify-between">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <h3 class="font-semibold text-white text-base">Harvard CS50x</h3>
-                            <span class="text-xs font-mono text-slate-400">
-                                <span class="lang-en">Issued May 2026</span>
-                                <span class="lang-de">Ausgestellt Mai 2026</span>
-                            </span>
-                        </div>
-                        <p class="text-sm text-slate-400 leading-relaxed">
-                            <span class="lang-en">Introduction to Computer Science from Harvard University, covering algorithms, memory management, SQL, and programming fundamentals.</span>
-                            <span class="lang-de">Einführung in die Informatik der Harvard University mit Fokus auf Algorithmen, Speicherverwaltung, SQL und Programmiergrundlagen.</span>
-                        </p>
-                    </div>
-                    <div class="pt-3 border-t border-borderSubtle/60 flex items-center justify-between text-xs text-slate-400">
-                        <span class="font-mono text-[11px] text-slate-500">ID: 433365b7-e595-4dfa-8bb4-b5b364f66201</span>
-                        <a href="assets/CS50x_Certificate.pdf" target="_blank" class="text-accentBlue hover:text-blue-400 transition-colors inline-flex items-center gap-1 font-medium">
-                            <span class="lang-en">Verify</span>
-                            <span class="lang-de">Verifizieren</span>
-                            <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- EPFL Space Mission Design -->
-                <div class="p-6 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 flex flex-col justify-between">
-                    <div class="space-y-3">
-                        <div class="flex items-center justify-between">
-                            <h3 class="font-semibold text-white text-base">EPFL Space Mission Design</h3>
-                            <span class="text-xs font-mono text-slate-400">
-                                <span class="lang-en">Issued Oct. 2026</span>
-                                <span class="lang-de">Ausgestellt Okt. 2026</span>
-                            </span>
-                        </div>
-                        <p class="text-sm text-slate-400 leading-relaxed">
-                            <span class="lang-en">edX verified certificate covering orbital mechanics, spacecraft subsystems, propulsion, and mission planning frameworks.</span>
-                            <span class="lang-de">Zertifikat über Orbitalmechanik, Raumfahrzeug-Subsysteme, Antriebssysteme und Missionsplanung der EPFL.</span>
-                        </p>
-                    </div>
-                    <div class="pt-3 border-t border-borderSubtle/60 flex items-center justify-between text-xs text-slate-400">
-                        <span class="font-mono text-[11px] text-slate-500">ID: 69310ea121934419a1554bffe41eec6a</span>
-                        <a href="assets/EPFL_Space_Mission_Design_Certificate.pdf" target="_blank" class="text-accentBlue hover:text-blue-400 transition-colors inline-flex items-center gap-1 font-medium">
-                            <span class="lang-en">Verify</span>
-                            <span class="lang-de">Verifizieren</span>
-                            <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- SECTION 3: Current Reading & Academic Focus -->
-        <section class="space-y-6 pt-12 border-t border-borderSubtle">
-            <div class="space-y-2">
-                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-accentBlue/10 border border-accentBlue/20 text-accentBlue text-xs font-mono">
-                    <i class="fas fa-book-open"></i> /reading-list
-                </div>
-                <h2 class="text-2xl font-bold tracking-tight text-white">
-                    <span class="lang-en">Current Reading & Academic Focus</span>
-                    <span class="lang-de">Aktuelle Lektüre & Akademischer Fokus</span>
-                </h2>
-            </div>
-
-            <div class="grid gap-4 sm:grid-cols-2">
-                
-                <!-- Item 1: The Feynman Lectures on Physics -->
-                <div class="p-5 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 hover:border-accentPurple/50 transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[11px] font-mono text-accentPurple bg-accentPurple/10 border border-accentPurple/20 px-2 py-0.5 rounded">
-                                <span class="lang-en">Physics & Mechanics</span>
-                                <span class="lang-de">Physik & Mechanik</span>
-                            </span>
-                        </div>
-                        <h3 class="font-semibold text-white text-base">The Feynman Lectures on Physics</h3>
-                        <p class="text-xs text-slate-400 mt-1">Richard Feynman, Robert Leighton, Matthew Sands</p>
-                    </div>
-                    <p class="text-xs text-slate-400 leading-relaxed pt-3 border-t border-borderSubtle/60">
-                        <span class="lang-en">Working through classical mechanics, conservation principles, and rotational dynamics to build deep physical intuition.</span>
-                        <span class="lang-de">Vertiefung in klassische Mechanik, Erhaltungssätze und Rotationsdynamik zur Entwicklung tiefen physikalischen Verständnisses.</span>
+                    <h2 class="text-xl font-semibold text-white">
+                        <span class="lang-en">Split-Flap Display &amp; Actuated Mechanisms</span>
+                        <span class="lang-de">Fallblattanzeige &amp; Aktuatorik</span>
+                    </h2>
+                    <p class="text-sm text-textMuted leading-relaxed">
+                        <span class="lang-en">Modular mechanical flap units designed in Fusion 360 and 3D printed in PLA/PETG, driven by ESP32 microcontrollers, stepper motors, and Hall-effect home indexing after testing torque limits empirically.</span>
+                        <span class="lang-de">Modulare mechanische Fallblatt-Einheiten, konstruiert in Fusion 360 und in PLA/PETG gedruckt, angesteuert über ESP32, Schrittmotoren und Hall-Sensoren nach empirischer Drehmomentprüfung.</span>
                     </p>
                 </div>
+                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">ESP32</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">STEPPER &amp; HALL</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">FUSION 360 / 3D PRINT</span>
+                </div>
+            </article>
 
-                <!-- Item 2: The Elegant Universe -->
-                <div class="p-5 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 hover:border-accentBlue/50 transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[11px] font-mono text-accentBlue bg-accentBlue/10 border border-accentBlue/20 px-2 py-0.5 rounded">
-                                <span class="lang-en">Theoretical Physics</span>
-                                <span class="lang-de">Theoretische Physik</span>
-                            </span>
-                        </div>
-                        <h3 class="font-semibold text-white text-base">The Elegant Universe</h3>
-                        <p class="text-xs text-slate-400 mt-1">Brian Greene</p>
+            <!-- Project 2: Space Mission Design -->
+            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
+                        <span class="text-signalOrange">PROJ-02 // AEROSPACE</span>
+                        <span>MISSION ANALYSIS</span>
                     </div>
-                    <p class="text-xs text-slate-400 leading-relaxed pt-3 border-t border-borderSubtle/60">
-                        <span class="lang-en">Exploring string theory, the interplay between general relativity and quantum mechanics, and the fundamental nature of spacetime.</span>
-                        <span class="lang-de">Untersuchung der Stringtheorie, des Zusammenspiels von allgemeiner Relativitätstheorie und Quantenmechanik sowie der Natur der Raumzeit.</span>
+                    <h2 class="text-xl font-semibold text-white">
+                        <span class="lang-en">Orbital Mechanics &amp; Mission Architecture</span>
+                        <span class="lang-de">Orbitalmechanik &amp; Missionsarchitektur</span>
+                    </h2>
+                    <p class="text-sm text-textMuted leading-relaxed">
+                        <span class="lang-en">End-to-end mission design exercises covering orbit selection, propellant and delta-v budgets, power/thermal trade-offs, and attitude control concepts.</span>
+                        <span class="lang-de">Missionsauslegung von Orbitwahl über Treibstoff- und Delta-v-Budgets sowie Energie-/Thermik-Abwägungen bis hin zur Lageregelung.</span>
                     </p>
                 </div>
+                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">ORBITAL DYNAMICS</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">SYSTEMS ENGINEERING</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">DELTA-V</span>
+                </div>
+            </article>
 
-                <!-- Item 3: Six Easy Pieces -->
-                <div class="p-5 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 hover:border-accentPurple/50 transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[11px] font-mono text-accentPurple bg-accentPurple/10 border border-accentPurple/20 px-2 py-0.5 rounded">
-                                <span class="lang-en">Physics Fundamentals</span>
-                                <span class="lang-de">Physikalische Grundlagen</span>
-                            </span>
-                        </div>
-                        <h3 class="font-semibold text-white text-base">Six Easy Pieces</h3>
-                        <p class="text-xs text-slate-400 mt-1">Richard Feynman</p>
+            <!-- Project 3: Software & Interactive Web Tools -->
+            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
+                        <span class="text-signalOrange">PROJ-03 // SOFTWARE</span>
+                        <span>WEB &amp; ALGORITHMS</span>
                     </div>
-                    <p class="text-xs text-slate-400 leading-relaxed pt-3 border-t border-borderSubtle/60">
-                        <span class="lang-en">Foundational physics concepts ranging from atoms to quantum behavior, offering an accessible entry into Feynman's pedagogical approach.</span>
-                        <span class="lang-de">Grundlegende physikalische Konzepte von Atomen bis zum Quantenverhalten als zugänglicher Einstieg in Feynmans Lehrmethode.</span>
+                    <h2 class="text-xl font-semibold text-white">
+                        <span class="lang-en">Interactive Web Planners &amp; 3D Spatial Tools</span>
+                        <span class="lang-de">Interaktive Planer &amp; 3D-Raumwerkzeuge</span>
+                    </h2>
+                    <p class="text-sm text-textMuted leading-relaxed">
+                        <span class="lang-en">Browser-based project planners, habit trackers, spatial 3D layout tools, and algorithmic problem-solving built with modern JavaScript, React, and C/Python fundamentals.</span>
+                        <span class="lang-de">Browserbasierte Projektplaner, Habit-Tracker, räumliche 3D-Werkzeuge sowie algorithmische Lösungen auf Basis von JavaScript, React und C/Python.</span>
                     </p>
                 </div>
+                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">JAVASCRIPT / REACT</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">C &amp; PYTHON</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">GIT / VERCEL</span>
+                </div>
+            </article>
 
-                <!-- Item 4: Six Not-So-Easy Pieces -->
-                <div class="p-5 rounded-2xl bg-cardBg border border-borderSubtle space-y-3 hover:border-accentBlue/50 transition-all flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-[11px] font-mono text-accentBlue bg-accentBlue/10 border border-accentBlue/20 px-2 py-0.5 rounded">
-                                <span class="lang-en">Relativity & Spacetime</span>
-                                <span class="lang-de">Relativität & Raumzeit</span>
-                            </span>
-                        </div>
-                        <h3 class="font-semibold text-white text-base">Six Not-So-Easy Pieces</h3>
-                        <p class="text-xs text-slate-400 mt-1">Richard Feynman</p>
+            <!-- Project 4: Historical Monograph & Archival Research -->
+            <article class="rounded-md bg-cardBg border border-borderSubtle p-6 flex flex-col justify-between space-y-5">
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between text-[11px] font-mono text-textMuted">
+                        <span class="text-signalOrange">PROJ-04 // HISTORICAL RESEARCH</span>
+                        <span>PUBLISHED BOOK</span>
                     </div>
-                    <p class="text-xs text-slate-400 leading-relaxed pt-3 border-t border-borderSubtle/60">
-                        <span class="lang-en">Advanced conceptual frameworks focusing on Einstein's relativity theory, physical symmetry, and the structure of spacetime.</span>
-                        <span class="lang-de">Fortgeschrittene konzeptionelle Rahmenbedingungen mit Fokus auf Einsteins Relativitätstheorie, physikalische Symmetrie und Raumzeit.</span>
+                    <h2 class="text-xl font-semibold text-white">
+                        Die Unglaubliche Geschichte von Rosa Willinger
+                    </h2>
+                    <p class="text-sm text-textMuted leading-relaxed">
+                        <span class="lang-en">Co-authored historical biography published with Edition Virgines (ISBN 978-3-910246-43-0), synthesizing archival documents and historical context with rigorous source verification.</span>
+                        <span class="lang-de">Mitverfasste historische Biografie bei Edition Virgines (ISBN 978-3-910246-43-0) auf Basis von Archivquellen und präziser historischer Einordnung.</span>
                     </p>
                 </div>
+                <div class="pt-3 border-t border-borderSubtle flex flex-wrap gap-2 text-[11px] font-mono text-textMuted">
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">PRIMARY SOURCES</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">MONOGRAPH</span>
+                    <span class="px-2 py-0.5 rounded bg-darkBg border border-borderSubtle">RHINELAND HISTORY</span>
+                </div>
+            </article>
 
-            </div>
         </section>
 
     </main>
